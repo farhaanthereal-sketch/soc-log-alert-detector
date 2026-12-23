@@ -22,4 +22,4 @@ Parsed the exported logs using Python to flag the repeated failed logon attempts
 
 ### How to Run the Windows 4625 Parser
 ```bash
-python win_detector.py
+python detector.py
