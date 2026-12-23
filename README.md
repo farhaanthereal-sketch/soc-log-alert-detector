@@ -1,7 +1,7 @@
 
 # soc-log-alert-detector
 
-​Overview:
+​Overview:Screenshots are there in other files
 ## Live VirtualBox SOC Lab Validation
 
 To validate this detector against real security events, I built an isolated host-only/internal network lab in Oracle VirtualBox (`192.168.10.0/24`):
