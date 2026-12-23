@@ -1,7 +1,7 @@
 
 # soc-log-alert-detector
 
-​Overview:Screenshots are there included with this
+​Overview:A lightweight Python log-analysis tool for detecting brute-force authentication attempts and exporting alerts to `soc_alert_report.csv`.
 ## Live VirtualBox SOC Lab Validation
 
 To validate this detector against real security events, I built an isolated host-only/internal network lab in Oracle VirtualBox (`192.168.10.0/24`):
@@ -20,7 +20,7 @@ Filtered Windows Event Viewer (`Windows Logs -> Security`) for Event ID `4625` (
 Parsed the exported logs using Python to flag the repeated failed logon attempts:
 ![Detector Output](detector_output.png)
 
-### How to Run the Windows 4625 Parser
+### How to Run the Detector
 ```bash
 python detector.py
 ```
