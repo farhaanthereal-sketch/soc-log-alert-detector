@@ -1,0 +1,2 @@
+source_ip,target_user,failed_attempts,severity,alert_type
+10.10.10.105,fakeadmin,7,MEDIUM,Potential Brute Force
