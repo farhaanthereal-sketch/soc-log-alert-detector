@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-    A["Windows Event Logs<br/>(Exported Event ID 4625)"] --> B["Log Parser<br/>(Python Script)"]
+    A["Auth Logs<br/>(Linux auth.log / Event ID 4625)"] --> B["Log Parser<br/>(Python Script)"]
     B --> C["Failed Logon Counter<br/>(Group by Source IP / User)"]
     C --> D{"Exceeds Brute-Force<br/>Threshold?"}
     D -->|"Yes"| E["Generate Alert Output<br/>(Timestamp · IP · Count)"]
