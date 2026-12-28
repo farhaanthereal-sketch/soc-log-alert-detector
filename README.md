@@ -1,5 +1,14 @@
 # SOC Log Alert Detector
 
+```mermaid
+flowchart LR
+    A["Windows Event Logs<br/>(Exported Event ID 4625)"] --> B["Log Parser<br/>(Python Script)"]
+    B --> C["Failed Logon Counter<br/>(Group by Source IP / User)"]
+    C --> D{"Exceeds Brute-Force<br/>Threshold?"}
+    D -->|"Yes"| E["Generate Alert Output<br/>(Timestamp · IP · Count)"]
+    D -->|"No"| F["Ignore / Log Normal Event"]
+```
+
 A lightweight Python detection tool that parses **Linux SSH authentication logs (`auth.log`)** to identify repeated failed login attempts and flag potential brute-force attacks.
 
 ## Why I Built This
